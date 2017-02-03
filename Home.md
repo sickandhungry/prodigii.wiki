@@ -1,5 +1,17 @@
 # Ideas
 
+## Purpose
+
+Prodigii is a web application for comparing lyrics in different songs.
+
+I got the idea by thinking about how different the lyrics are in Chance the Rapper's earlier albums vs his new album. How have the keywords changed? What has stayed the same?
+
+## Data
+
+The app will be initially populated with Chance lyrics, but any songs can be added. 
+
+A JSON document holds song title, album name, and link to a .txt file with lyrics scraped from Genius.
+
 ## Layout
 
 After header and navbar, user will be presented with two text input boxes. As the user types, they will be presented with a predictive dropdown of songs in the database. After choosing a song, the album and year (album art?) will be listed under the input boxes.
