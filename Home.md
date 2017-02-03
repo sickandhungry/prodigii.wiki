@@ -10,7 +10,7 @@ I got the idea by thinking about how different the lyrics are in Chance the Rapp
 
 The app will be initially populated with Chance lyrics, but any songs can be added. 
 
-A JSON document holds song title, album title, artist name, and link to a text file with lyrics scraped from Genius.
+A JSON document holds song title, album title, artist name, and link to a text file with lyrics scraped from Genius (thanks to [djanatyn](https://github.com/djanatyn) for scraping!).
 
 ## Layout
 
