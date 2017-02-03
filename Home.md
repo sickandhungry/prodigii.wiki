@@ -4,7 +4,7 @@
 
 Prodigii is a web application for comparing lyrics in different songs.
 
-I got the idea by thinking about how different the lyrics are in Chance the Rapper's earlier albums vs his new album. How have the keywords changed? What has stayed the same?
+I got the idea by thinking about how different the lyrics are in Chance the Rapper's earlier albums and his new album. How have the keywords changed? What has stayed the same?
 
 ## Data
 
