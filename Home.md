@@ -16,6 +16,6 @@ SONG 1 INPUT BOX--------------------------SONG 2 INPUT BOX
 
 SONG 1 ALBUM, YEAR----------------------SONG 2 ALBUM, YEAR
 
-SONG 1 CIRCLE----------INTERSECTION---------SONG 2 CIRCLE
+SONG 1 CIRCLE-----------INTERSECTION----------SONG 2 CIRCLE
 
-SONG 1 LYRICS-------------------------------SONG 2 LYRICS
+SONG 1 LYRICS---------------------------------SONG 2 LYRICS
