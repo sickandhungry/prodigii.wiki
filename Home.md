@@ -10,7 +10,7 @@ Under the compare button will be the text bar. Rather than generating a Venn Dia
 
 The complete song lyrics will appear beneath the diagram. If somebody clicks a word in the diagram, the lines that word appears in will become highlighted. 
 
-The entirety of the page (besides navbar and compare button) will be split based on the two input boxes:
+The entirety of the page (besides navbar and compare button) will be split in half based on the two input boxes:
 
 SONG 1 INPUT BOX--------------------------SONG 2 INPUT BOX
 
