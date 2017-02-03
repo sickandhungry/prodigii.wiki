@@ -16,9 +16,9 @@ A JSON document holds song title, album, and link to .txt file with lyrics scrap
 
 After header and navbar, user will be presented with two text input boxes. As the user types, they will be presented with a predictive dropdown of songs in the database. After choosing a song, the album and year (album art?) will be listed under the input boxes.
 
-There will be a Compare button in the center under the input boxes.
+There will be a compare button in the center under the input boxes. After choosing two songs from the dropdown, the user will click the compare button to generate the diagram.
 
-Under the compare button will be the text bar. Rather than generating a Venn Diagram, we will use a pre-made image as a background for the data. After the user chooses two songs, the Venn Diagram will be populated with words from the song.
+Under the compare button will be the diagram. Rather than generating a Venn Diagram, we will use a pre-made image as a background for the data. After the user chooses two songs, the Venn Diagram will be populated with words from the song.
 
 Commonly used words (a, the, etc.) will be left out. Words will be sized based on their frequency in the song. Words will be colored (lighter or darker versions of the background color) based on their length or frequency in the English language. As users hover over words, a small popup will appear to show the number of times the word was used.
 
