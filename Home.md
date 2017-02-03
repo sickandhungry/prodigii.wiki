@@ -6,7 +6,9 @@ After header and navbar, user will be presented with two text input boxes. As th
 
 There will be a Compare button in the center under the input boxes.
 
-Under the compare button will be the text bar. Rather than generating a Venn Diagram, we will use a pre-made image as a background for the data. After the user chooses two songs, the Venn Diagram will be populated with words from the song. Commonly used words (a, the, etc.) will be left out. Words will be sized based on their frequency in the song. Words will be colored (lighter or darker versions of the background color) based on their length or frequency in the English language. As users hover over words, a small popup will appear to show the number of times the word was used.
+Under the compare button will be the text bar. Rather than generating a Venn Diagram, we will use a pre-made image as a background for the data. After the user chooses two songs, the Venn Diagram will be populated with words from the song.
+
+Commonly used words (a, the, etc.) will be left out. Words will be sized based on their frequency in the song. Words will be colored (lighter or darker versions of the background color) based on their length or frequency in the English language. As users hover over words, a small popup will appear to show the number of times the word was used.
 
 The complete song lyrics will appear beneath the diagram. If somebody clicks a word in the diagram, the lines that word appears in will become highlighted. 
 
