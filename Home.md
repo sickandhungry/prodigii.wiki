@@ -1,4 +1,4 @@
-# Ideas
+# Prodigii - Ideas
 
 ## Purpose
 
