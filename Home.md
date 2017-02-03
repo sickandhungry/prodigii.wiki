@@ -12,10 +12,10 @@ The complete song lyrics will appear beneath the diagram. If somebody clicks a w
 
 The entirety of the page (besides navbar and compare button) will be split based on the two input boxes:
 
-SONG 1 INPUT BOX-------------------SONG 2 INPUT BOX
+SONG 1 INPUT BOX---------------------SONG 2 INPUT BOX
 
 SONG 1 ALBUM, YEAR-----------------SONG 2 ALBUM, YEAR
 
-SONG 1 CIRCLE-----INTERSECTION-----SONG 2 CIRCLE
+SONG 1 CIRCLE--------INTERSECTION-------SONG 2 CIRCLE
 
-SONG 1 LYRICS----------------------SONG 2 LYRICS
+SONG 1 LYRICS-------------------=====---SONG 2 LYRICS
