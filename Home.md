@@ -1,0 +1,20 @@
+# Ideas
+
+# Layout
+
+After header and navbar, user will be presented with two text input boxes. As the user types, they will be presented with a predictive dropdown of songs in the database. After choosing a song, the album and year (album art?) will be listed under the input boxes.
+
+There will be a Compare button in the center under the input boxes.
+
+Under the compare button will be the text bar. Rather than generating a Venn Diagram, we will use a pre-made image as a background for the data. After the user chooses two songs, the Venn Diagram will be populated with words from the song. Commonly used words (a, the, etc.) will be left out. Words will be sized based on their frequency in the song. Words will be colored (lighter or darker versions of the background color) based on their length or frequency in the English language. As users hover over words, a small popup will appear to show the number of times the word was used.
+
+The complete song lyrics will appear beneath the diagram. If somebody clicks a word in the diagram, the lines that word appears in will become highlighted. 
+
+The entirety of the page (besides navbar and compare button) will be split based on the two input boxes:
+
+SONG 1 INPUT BOX                   SONG 2 INPUT BOX
+SONG 1 ALBUM, YEAR                 SONG 2 ALBUM, YEAR
+
+SONG 1 CIRCLE      INTERSECTION    SONG 2 CIRCLE
+
+SONG 1 LYRICS                      SONG 2 LYRICS
