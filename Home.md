@@ -1,6 +1,6 @@
 # Ideas
 
-# Layout
+## Layout
 
 After header and navbar, user will be presented with two text input boxes. As the user types, they will be presented with a predictive dropdown of songs in the database. After choosing a song, the album and year (album art?) will be listed under the input boxes.
 
